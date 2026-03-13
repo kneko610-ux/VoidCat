@@ -1,0 +1,35 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Replit-specific
+.replit
+.cache/
+.upm/
+.local/
+replit.md
+replit_zip_error_log.txt
+.replit.nix
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Root-level screenshots
+chat_bottom.png
+feed-panel-after-feed.png
+final-full-page.png
+private-chat-with-messages.png
+
+# Attached assets (raw uploads, not part of source)
+attached_assets/
+
+# OS files
+Thumbs.db
+*.swp
+*.swo
+*~
